@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <!-- Background fixo com gradientes -->
+    <div class="bg" aria-hidden="true"></div>
+
+    <header class="topbar">
+        <div class="container topbar__inner">
+            <a class="brand" href="#home">Gustavo Miguel Dias Martins</a>
+
+            <nav class="nav">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#projects">Projects</a>
+            </nav>
+
+            <a class="btn btn--pill" href="#contact">Get in touch</a>
+        </div>
+    </header>
+
+    <main class="container" id="home">
+        <!-- HERO -->
+        <section class="hero">
+            <div class="hero__left reveal">
+                <p class="kicker">Software Developer (Java • Web • Python • SQL • Git • Cyber)</p>
+
+                <h1 class="hero__title">
+                    <span class="hero__titleFill">Systems Analysis</span>
+                    <span class="hero__titleOutline">& Software Development</span>
+                </h1>
+
+                <div class="hero__chips">
+                    <div class="chip">Web Apps</div>
+                    <div class="chip">Dashboards</div>
+                    <div class="chip">Automations</div>
+                    <div class="chip">APIs</div>
+                </div>
+
+                <div class="hero__cta">
+                    <a class="btn" href="#projects">View projects</a>
+                    <a class="btn btn--ghost" href="#about">About me</a>
+                </div>
+            </div>
+
+            <div class="hero__right reveal">
+                <div class="portrait">
+                    <div class="portrait">
+                        <div class="portrait__img" aria-hidden="true">
+                            <img class="portrait__photo" src="./img/pfp.jpg" alt="Foto do Gustavo" />
+                        </div>
+
+                        <div class="card float float--1">
+                            <h3>Design that speaks louder than words.</h3>
+                            <p>I build products with a focus on UX, performance, and clear deliverables.</p>
+                        </div>
+
+                        <div class="card float float--2">
+                            <div class="miniRow">
+                                <span class="dot"></span>
+                                <span>Available for projects</span>
+                            </div>
+                        </div>
+
+                        <a class="connect" href="#contact" aria-label="Conectar">CONNECT</a>
+                    </div>
+                </div>
+        </section>
+
+        <!-- ABOUT -->
+        <section class="about" id="about">
+            <div class="about__bgText" aria-hidden="true">ABOUT</div>
+
+            <div class="about__grid">
+                <div class="about__col reveal">
+                    <h2 class="sectionTitle">Education</h2>
+                    <div class="stack">
+                        <div class="item">
+                            <div class="item__title">FIAP — Higher Education Technology Degree (Brazil): Systems
+                                Analysis & Software Development</div>
+                            <div class="item__meta">Comparable focus: Software Development / IT fundamentals (Java, Web,
+                                Python, SQL, Git, Agile/Scrum).</div>
+                        </div>
+                    </div>
+
+                    <h2 class="sectionTitle mt">Experience</h2>
+                    <div class="stack">
+                        <div class="item">
+                            <div class="item__title">Ops & Analytics</div>
+                            <div class="item__meta">BI, automation, reporting, processes</div>
+                        </div>
+                    </div>
+
+                    <h2 class="sectionTitle mt">Achievements</h2>
+                    <div class="stack">
+                        <div class="item">
+                            <div class="item__title">Projects delivered</div>
+                            <div class="item__meta">+10 internal solutions</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about__center reveal">
+                    <div class="card bigCard">
+                        <h2>About me</h2>
+                        <p>
+                            I build practical software solutions with a focus on clean code,
+                            clear UI, and automation. My current toolkit includes Java, modern web
+                            (HTML/CSS/JS), Python, SQL, and Git, working in Agile/Scrum environments.
+                        </p>
+
+                        <div class="badges">
+                            <span class="badge">HTML/CSS/JS</span>
+                            <span class="badge">Power BI</span>
+                            <span class="badge">SQL</span>
+                            <span class="badge">Python</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about__col reveal">
+                    <h2 class="sectionTitle">Languages</h2>
+                    <div class="stack">
+                        <div class="item">
+                            <div class="item__title">Português</div>
+                            <div class="item__meta">Native</div>
+                        </div>
+                        <div class="item">
+                            <div class="item__title">Inglês</div>
+                            <div class="item__meta">Intermediary (B1 Cambridge)</div>
+                        </div>
+                    </div>
+
+                    <h2 class="sectionTitle mt">Software</h2>
+                    <div class="stack">
+                        <div class="item">
+                            <div class="item__title">VS Code • Git • Figma • Oracle</div>
+                            <div class="item__meta">Workflow</div>
+                        </div>
+                        <div class="item">
+                            <div class="item__title">Power BI • Excel</div>
+                            <div class="item__meta">Modeling and reporting</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROJECTS -->
+        <section class="projects" id="projects">
+            <div class="sectionHead reveal">
+                <h2 class="sectionTitle2">Projects</h2>
+                <p>Some projects focused on impact and execution.</p>
+            </div>
+
+            <div class="projectGrid">
+                <article class="card project reveal">
+                    <h3>Dashboard Operacional</h3>
+                    <p>KPIs, DAX, modelagem e visão gerencial.</p>
+                    <div class="tags">
+                        <span>Power BI</span><span>DAX</span><span>ETL</span>
+                    </div>
+                    <div class="links">
+                        <a href="#" aria-label="Demo">Demo</a>
+                        <a href="#" aria-label="Repo">Repo</a>
+                    </div>
+                </article>
+
+                <article class="card project reveal">
+                    <h3>Automação CSV → DB</h3>
+                    <p>Pipeline mensal com validação e carga.</p>
+                    <div class="tags">
+                        <span>Python</span><span>SQL</span><span>Jobs</span>
+                    </div>
+                    <div class="links">
+                        <a href="#">Demo</a>
+                        <a href="#">Repo</a>
+                    </div>
+                </article>
+
+                <article class="card project reveal">
+                    <h3>Sistema CRUD</h3>
+                    <p>Cadastro, auditoria, filtros e relatórios.</p>
+                    <div class="tags">
+                        <span>JS</span><span>API</span><span>UI</span>
+                    </div>
+                    <div class="links">
+                        <a href="#">Demo</a>
+                        <a href="#">Repo</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section class="contact" id="contact">
+            <div class="contact__title reveal">LET’S CONNECT</div>
+
+            <div class="contact__grid">
+                <div class="card contactCard reveal">
+                    <div class="label">NAME</div>
+                    <div class="value">Gustavo Miguel Dias Martins</div>
+                </div>
+
+                <div class="card contactCard reveal">
+                    <div class="label">EMAIL</div>
+                    <div class="value">
+                        <a href="mailto:seuemail@exemplo.com">gu.migueldm@gmail.com</a>
+                    </div>
+                </div>
+
+                <div class="card contactCard reveal">
+                    <div class="label">PHONE</div>
+                    <div class="value">+55 (11) 996674053</div>
+                </div>
+
+                <div class="card contactCard reveal">
+                    <div class="label">LOCATION</div>
+                    <div class="value">São Paulo-SP - Brasil</div>
+                </div>
+
+                <div class="card contactCard reveal contactCard--wide">
+                    <div class="label">SOCIALS</div>
+                    <div class="value socials">
+                        <a href="#">LinkedIn (disable)</a>
+                        <a href="https://github.com/GustavoMDM-Git/">GitHub</a>
+                        <a href="https://www.instagram.com/gustavo.diasz_?igsh=dnd3bThhdzlibTdm">Instagram</a>
+                    </div>
+                </div>
+
+                <div class="card contactCard reveal contactCard--wide">
+                    <div class="label">MESSAGE</div>
+                    <form class="form">
+                        <input type="text" placeholder="Seu nome" />
+                        <input type="email" placeholder="Seu email" />
+                        <textarea rows="4" placeholder="Sua mensagem"></textarea>
+                        <button class="btn" type="button">Send</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <footer class="footer">
+            <span>© <span id="year"></span> Gustavo Miguel Dias Martins</span>
+            <span>Built with HTML/CSS/JS</span>
+        </footer>
+    </main>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
